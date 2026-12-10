@@ -1,7 +1,7 @@
 [versions]
 agp = "8.11.1"
 androidxActivity = "1.11.0"
-bouncycastle = "1.84"
+bouncycastle = "1.87"
 coroutines = "1.11.0"
 flowbinding = "1.2.0"
 hilt = "2.61"
